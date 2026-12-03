@@ -229,4 +229,3 @@ pip install -r requirements.txt
 
 ---
 
-> **Disclaimer:** Proyek ini dibuat untuk tujuan akademik dan bukan alat diagnosis medis.
